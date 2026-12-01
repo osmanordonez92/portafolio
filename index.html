@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osmán Ordóñez</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="navigation-bar">
+            <div class="page-title">
+                <img class="photo" src="img/photo.jpg" alt="Mi foto">
+                <h1>Osmán Ordóñez</h1>
+            </div>
+            <nav class="nav-list">
+                <ul>
+                    <li><a href="#about-me" class="nav-link">Sobre mí</a></li>
+                    <li><a href="#skills" class="nav-link">Habilidades</a></li>
+                    <li><a href="#projects" class="nav-link">Proyectos</a></li>
+                    <li><a href="#contact" class="nav-link">Contacto</a></li>
+                </ul>
+                <button class="close-button" onclick="close_menu()">X</button>
+            </nav>
+            <button class="menu-button" onclick="open_menu()"><img src="img/menu-button.png" alt="Botón de menú"></button>
+        </div>
+    </header>
+    <main>
+        <section class="about-me width-bar" id="about-me">
+            <img class="my-photo" src="img/photo.jpg" alt="mi-foto">
+            <div class="bio-container animate__animated animate__shakeX">
+                <div class="bio-content">
+                    <h2 class="bio-title">Sobre Mí</h2>
+                    <p class="bio-text">Soy técnico en Confección y Publicación de Páginas web con sólida formación en diseño de 
+                        interfaces y despliegue de sitios en entornos de producción. Con conocimientos actualizados en lenguajes de 
+                        programación frontend, maquetación y sistemas de gestión de contenidos (CMS).</p>
+                </div>
+            </div>
+        </section>
+        <section class="more-about-me">
+            <h2>Más sobre mí</h2>
+            <p>Técnico en Confección y Publicación de Páginas web con sólida formación en diseño de interfaces y despliegue de sitios en 
+                entornos de producción. Capacidad de mostrada para crear webs atractivas y adaptables mediante proyectos académicos y 
+                personales. Con conocimientos actualizados en lenguajes de programación frontend, maquetación y sistemas de gestión de 
+                contenidos (CMS).</p>
+            <p>Destaco por mi atención al detalle, capacidad de autoaprendizaje y compromiso para transformar diseños conceptuales en 
+                plataformas web totalmente funcionales y listas para su lanzamiento.</p>
+            <p>Capacitado para gestionar el ciclo completo de una página web, desde el bocetado inicial hasta su publicación definitiva 
+                en internet.</p>
+            <p>Proactivo, creativo y con ganas de poner en práctica mis habilidades técnicas en un entorno laboral que me permita seguir 
+                creciendo profesionalmente.</p>
+        </section>
+        <section class="skills" id="skills">
+            <h2 class="skills-header">Mis habilidades</h2>
+            <div class="skills-container">
+                <div class="skills-set animate__animated animate__pulse">
+                    <div class="icon-card">
+                        <img src="img/html-5.svg" alt="HTML 5" title="HTML5">
+                        <p><strong>HTML5</strong></p>
+                    </div>
+                    <div class="icon-card">
+                        <img src="img/css3.svg" alt="CSS3" title="CSS3">
+                        <p><strong>CSS3</strong></p>
+                    </div>
+                    <div class="icon-card">
+                        <img src="img/javascript.svg" alt="javascript" title="javascript">
+                        <p><strong>javascript</strong></p>
+                    </div>
+                    <div class="icon-card">
+                        <img src="img/wordpress-icon-logo-png.png" alt="WordPress" title="WordPress">
+                        <p><strong>WordPress</strong></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="projects" id="projects">
+            <div class="project-container">
+                <h2 class="project-header">Mis proyectos</h2>
+                <p class="project-text">Por ahora, los tres proyectos mostrados aquí son proyectos de curso para mostrar mis habilidades en el desarrollo de 
+                    páginas web.</p>
+                <div class="project-set">
+                    <div class="project-card">
+                        <img src="img/logo-eide.png" alt="EIDE" title="EIDE" id="eide-icon">
+                        <h4>EIDE</h4>
+                        <p>Proyecto de curso con el objetivo de crear una imitación de la página principal de EIDE. El proyecto solo
+                            cuenta con la página principal. Si le interesa comparar el proyecto con la verdadera página de EIDE, puede
+                            encontrar la verdadera página de EIDE <a href="https://eidedesign.eus/" target="_blank">aquí</a>.</p>
+                        <article class="view-project"><a href="pages/eide/eide.html">Ver proyecto</a></article>
+                    </div>
+                    <div class="project-card">
+                        <img src="img/shima-enaga.png" alt="Shima enaga" title="Shima enaga" id="shima-enaga-icon">
+                        <h4>Newsletter Shima enaga</h4>
+                        <p>Proyecto de curso donde se desarrolla una newsletter sobre el pájaro Shima enaga; una especie de pájaro 
+                            minúsculo que habita exclusivamente en la isla de Hokkaido, al norte de Japón. Puedes saber sobre el adorable
+                            Shima enaga haciendo clic sobre el enlace.</p>
+                        <article class="view-project"><a href="pages/newsletter-shima-enaga/newsletter-shima-enaga.html">Ver proyecto</a></article>
+                    </div>
+                    <div class="project-card">
+                        <img src="img/partenon.png" alt="Mitología griega" title="Mitología griega" id="mitologia-griega-icon">
+                        <h4>Newsletter Mitología griega</h4>
+                        <p>Proyecto de curso sobre la creación de una newsletter sobre la mitología griega. La newsletter cuenta con artículos
+                            sobre los dioses olímpicos y cuatro grandes leyendas de la mitología. Puedes saber más sobre la mitología griega 
+                            haciendo clic sobre el enlace.</p>
+                        <article class="view-project"><a href="pages/newsletter-mitologia-griega/newsletter-mitologia-griega.html">Ver proyecto</a></article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contact" id="contact">
+            <h2>Contáctame</h2>
+            <p class="phone"><strong>Teléfono: 634 87 50 03</strong></p>
+            <p class="email"><strong>Email: osmordmen@gmail.com</strong></p>
+        </section>
+        <div class="social-container">
+            <a href="https://es.linkedin.com/in/osm%C3%A1n-ord%C3%B3%C3%B1ez-me%C3%B1ique-6889a828" target="_blank"><img src="img/icons8-linkedin-48.png" alt="LinkedIn" title="LinkedIn" class="social-icon"></a>
+            <!-- <a href="#" target="_blank"><img src="img/icons8-x-48.png" alt="X" title="X" class="social-icon"></a>
+            <a href="#" target="_blank"><img src="img/icons8-facebook-48.png" alt="Facebook" title="Facebook" class="social-icon"></a> -->
+        </div>
+    </main>
+    <footer>
+        <p class="copy">&copy; Copyright 2026.</p>
+        <div class="politics">
+            <a href="#" class="politic-button">Política de cookies</a>
+            <a href="#" class="politic-button">Política de privacidad</a>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
